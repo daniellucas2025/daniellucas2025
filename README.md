@@ -11,7 +11,7 @@ Mesmo sem atuar profissionalmente como programador tradicional, utilizo **Inteli
 - 📱 **[DL Notes](https://github.com/daniellucas2025/dlnotes)** — Aplicativo Android de anotações e caderno digital (Kotlin & Jetpack Compose) com suporte avançado à S Pen, leitura e edição de PDFs, mapas mentais, fitas de estudo, OCR offline e sincronização com Google Drive.
 - 🗺️ **[Visualizador KML](https://github.com/daniellucas2025/visualizador-kml)** — Ferramenta prática para abrir, inspecionar e visualizar arquivos geográficos `.kml`.
 - 📏 **[Verificador KM](https://github.com/daniellucas2025/verificadorkm)** — Utilitário para conferência rápida de distâncias e quilometragens.
-- 📚 **[Caderno do TRT](https://github.com/daniellucas2025/caderno-do-trt)** & **[DL Concurseiro](https://github.com/daniellucas2025/dlconcurseiro)** — Ferramentas de organização de estudos, cronogramas e metas para concursos públicos.
+- 📚 **[DL Concurseiro](https://github.com/daniellucas2025/dlconcurseiro)** — Ferramentas de organização de estudos, cronogramas e metas para concursos públicos.
 - 🧰 **[DL Utils](https://github.com/daniellucas2025/dlutils)** — Coleção de utilitários práticos criados para agilizar tarefas cotidianas.
 
 ---
